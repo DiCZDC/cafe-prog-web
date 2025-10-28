@@ -1,0 +1,67 @@
+.card{
+    width: 100%;
+    height: 100vh;
+}
+.info{
+    background-color: #f0f0f0;
+    display: inline-block;
+}
+.info-text{
+    margin: 100px 10%;
+    
+    display: inline-flex;
+}
+.info-text h1{
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 30px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.info-text p{
+    font-size: 20px;
+    line-height: 1.5;
+    width: 40%;
+    padding: 20px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* Para centrar verticalmente el contenido de .info-text */
+.info-text {
+    display: inline-flex;
+    align-items: center;
+}
+.small_card {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: 30%;
+    border-radius: 30px;
+}
+
+.small_card h1 {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 30px;
+}
+.small_card svg {
+    padding-top: 10%;
+    margin: 4%;
+    vertical-align: middle;
+}
+.small_card.dark{
+    background-color: #361f19;
+    color: #cab7b1;
+}
+.small_card.light{
+    background-color: #dca56d;
+    color: #331e19;
+}   

@@ -1,0 +1,517 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* Global*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+.card{
+    width: 100%;
+    height: 100vh;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+.btn{
+    /*float:right;*/
+    text-align: center;
+}
+.btn.head_btn{
+    float: right;
+}
+/*Header*/
+header{
+    height: auto;
+    width: 100%;
+    padding: 10px 30px;
+    position: fixed;
+    font-size: 20px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.35) 100%);
+}
+header a{
+    margin: 10px;
+    padding: 5px;
+    float: left;
+
+}
+header a:hover{
+    transition: 0.3s;
+    color: white;
+    background-color: #33201a;
+}
+
+/*Poster*/
+.poster{
+    background-image: url('/assets/paper_text.png');
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    padding-top: 75px;
+    display: flex;
+    transition: 0.3s;
+}
+.poster > .img{
+    width: 50%;
+    justify-content: center;
+}
+.poster > .img img{
+    width: 100%;
+    height: auto;
+    transition:0.3s;
+}
+.poster > .img img:hover{
+    transform: scale(1.03);
+}
+
+.poster > .text{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.poster > .text h1{
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 70px;
+    font-weight: 400;
+}
+.poster > .text h1:hover{
+    transform: scale(1.02);
+    font-weight: 700;
+    transition: 0.3s;
+}
+.poster > .text .coffee{
+    padding-left: 300px;
+    font-weight: 600;
+}
+.card.poster > svg.arrow_down{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    height: 150px;
+    width:  150px;
+    color: #331e19;   
+    transition: 0.3s;
+
+}
+.card > svg.arrow_down:hover{
+    transform: scale(1.5);
+    transition: 0.3s;
+}
+/*Products*/
+.products{
+    display: inline-flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.product_btns{
+    padding: 50px;
+    padding-top: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: fit-content;
+    
+    }
+.product_btns a{
+    height: fit-content;
+    margin: 60px 50px;
+    padding: 20px;
+    font-size: 24px;
+    color: black;
+    background-image: linear-gradient(rgba(255,255,255,1), rgba(255,255,255,1)), url('/assets/coffee_splash.png');
+    
+    background-size: cover;    
+    background-position: center;
+    transition: 0.3s;
+}
+.product_btns a:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    background-image: linear-gradient(rgba(255,255,255,0.25), rgba(255,255,255,0.25)), url('/assets/coffee_splash.png');
+    
+    background-size: cover;
+    font-weight: 800;
+    background-position: center;
+}
+
+/*product-img*/
+.product-img{
+    width: 70%;
+    height: 100%;
+    align-self: stretch;
+    max-height: 60%;
+    /*background-color: red;*/
+}
+.product-img div.circle{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    /*background-color: brown;*/
+    border: 10px solid black;
+    border-radius: 50%;
+}
+/*product-description*/
+.product-description{
+    width: 30%;
+    height: 100vh;
+}
+.product-description.stars{
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    height: 100%;
+}
+.stars svg{
+    color: #f5c518;
+    width:  20px;
+    height: 20px;
+    margin: 0 1px;
+    transition: 0.3s;
+}
+.stars svg:hover{
+    color: #e6d9aa;
+}
+.product-description h1,h2{
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.product-description p{
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 50px 150px 20px 20px;
+}
+.product-description .quantity{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #331e19;
+    width: fit-content;
+    border-radius: 10px;
+}
+.product-description .quantity a {
+    color: white;
+}
+.product-description a.btn-add{
+    font-size: medium;
+    font-style: bolder;
+    display: inline-flex;
+    background-color: #dda569;
+    color: white;
+    border-radius: 10px;
+}
+.product-description a.btn:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+/* info */
+
+.info{
+    background-color: #f0f0f0;
+    display: inline-block;
+}
+.info-text{
+    margin: 100px 10%;
+    display: inline-flex;
+    align-items: center;
+}
+.info-text h1{
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 30px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.info-text p{
+    font-size: 20px;
+    line-height: 1.5;
+    width: 40%;
+    padding: 20px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.small_card {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: 30%;
+    margin: 4%;
+    border-radius: 30px;
+    padding: 20px;
+    transition: 0.3s;
+}
+.small_card h1 {
+    width: 100%;
+    text-align: center;
+    margin: 20px;
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 30px;
+}
+.small_card svg {
+    height: 60%;
+    margin: 5%;
+    vertical-align: middle;
+}
+.small_card.dark{
+    background-color: #361f19;
+    color: #cab7b1;
+}
+.small_card.light{
+    background-color: #dca56d;
+    color: #331e19;
+}   
+.small_card:hover > h1{
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+.small_card:hover > svg{
+    transform: scale(1.4);
+    transition: 0.3s;
+}
+
+
+/*Sabores*/
+
+.sabores h1{
+    font-family: 'Lexend Tera', sans-serif;
+    text-align: center;
+    width: 100%;
+    height: fit-content;
+    margin-top: 100px;
+    padding: 100px 0px 50px 0px;
+}
+.flavors{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: fit-content;
+    padding: 50px 0px 100px 0px;
+    margin-top: 50px    ;
+}
+
+.flavor-card{
+    color: #331e19;
+    background-color:#331e19;
+    border-radius: 130px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    text-align: center;
+    width: 300px;
+    height: fit-content;
+    transition: transform 0.3s;
+}
+.flavor-card img{
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.flavor-card:hover img{
+    transform: scale(1.3);
+    transition: transform 0.4s;
+}
+.flavor-info{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #331e19;
+    background-color: white;
+    width: 100%;
+    height: fit-content;
+    transition: transform 0.3s, background-color 0.3s;
+}
+.flavor-card:hover  .flavor-info{
+    background-color: #dda46e;
+}
+.flavor-info h2{
+    font-family: 'Lexend Tera', sans-serif;
+    font-size: 20px;
+    padding: 10px 0px 0px 0px;
+}
+.flavor-info p,a{
+    display: inline-flex;
+    font-size: 16px;
+    padding: 10px;
+    margin: 0px 20px;
+    line-height: 1.4;
+}
+.flavor-info a{
+    color: #331e19;
+    border: 1px solid #331e19;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-weight: bolder;
+}
+.flavor-info a:hover{
+    background-color: #331e19;
+    color: #dda46e;
+    transition: 0.3s;
+}
+
+
+
+.flavor-card:hover{
+    transform: scale(1.05);
+}
+
+.card.sabores > svg.arrow_down{
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    bottom: 20px;
+    height: 150px;
+    width: 150px;
+    color: #331e19;   
+    transition: 0.3s;
+}
+
+/*newsletter*/
+.newsletter{
+    background-color: #f0f0f0;
+    height: 60vh;
+    display: flex;
+}
+.newsletter .newsletter-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    width: 50%;
+    padding: 0px 7.5%;
+}
+.newsletter > .newsletter-text > h1,p{
+    margin: 5%;
+
+}
+.newsletter .newsletter-text h1{
+    font-size: 40px;
+}
+.newsletter .newsletter-text p{
+    font-size: 20px;
+    line-height: 1.5;
+}
+.newsletter > .newsletter-text > .subscribe{
+    margin: 0% 5%;
+    display: flex;
+    padding: 5px;
+    background-color: #331e19;
+    color: #dca56d;
+    border-radius: 10px;
+    width: fit-content;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.newsletter > .newsletter-text > .subscribe> input[type="email"]{
+    background-color: transparent;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border: 0px;
+    width: 60%;
+}
+.newsletter > .newsletter-text > .subscribe> a.btn.btn-subscribe{
+    background-color: #dca56d;
+    border-radius: 10px;
+    color: #331e19;
+    font-style: bolder;
+    padding: 10px 30px;
+    justify-content: center;
+    font-size: 20px;
+    width: fit-content;
+}
+.newsletter > .newsletter-text > .subscribe> a.btn.btn-subscribe:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.newsletter .newsletter-img{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+}
+.newsletter .newsletter-img img{
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.8s;
+}
+.newsletter .newsletter-img img:hover{
+    transform: scale(1.2);
+    transition: 0.8s;
+}
+
+/*footer*/
+footer{
+    font-family: 'Lexend Tera', sans-serif;
+    height: fit-content;
+    padding: 50px 10%;
+    background-color: #361f19;
+    color: white;
+    font-size: larger;
+    
+}
+footer > div{
+    display: flex;
+}
+
+
+.text div .content {
+    margin-top: 30px;
+    padding-left: 20px;
+}
+.text .marca p.content {
+    margin-right: 20%;
+}
+footer > div> div{
+    width:20%;
+}
+footer >div> div.marca{
+    width: 40%;
+}
+footer >div> div > h1,h2{
+        font-family: 'Lexend Tera', sans-serif;
+}
+
+
+footer hr{
+    margin-top: 50px;
+}
+.foot_btn{
+
+    display: block;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 0px;
+    padding-left: 0px;
+    color: white;
+    text-decoration: none;
+}
+.foot_btn:hover{
+    text-decoration: 2px underline;
+}
+footer >p{
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    font-size: medium;
+}
